@@ -12,7 +12,9 @@ This is not part of Cursor. One window backs up chats, settings, and SSH keys, r
 
 Version 1.4.1, Windows:
 
-https://github.com/itpersianet/CursorKeep/releases/download/v1.4.1/CursorKeep-1.4.1.msi
+https://github.com/itpersianet/CursorKeep/releases/download/v1.4.1/CursorKeep-1.4.1.exe
+
+Run that file. It is the program.
 
 ## What it does
 
@@ -32,7 +34,7 @@ From this folder, on Windows with Visual Studio 2022 Build Tools:
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
-The installer is written to `dist\CursorKeep-1.4.1.msi`.
+The program is written to `dist\CursorKeep.exe`.
 
 ---
 
@@ -50,7 +52,9 @@ The installer is written to `dist\CursorKeep-1.4.1.msi`.
 
 نسخهٔ ۱.۴.۱ برای ویندوز:
 
-https://github.com/itpersianet/CursorKeep/releases/download/v1.4.1/CursorKeep-1.4.1.msi
+https://github.com/itpersianet/CursorKeep/releases/download/v1.4.1/CursorKeep-1.4.1.exe
+
+همان فایل را اجرا کن. خودِ برنامه است.
 
 ## کار برنامه
 
@@ -70,4 +74,4 @@ https://github.com/itpersianet/CursorKeep/releases/download/v1.4.1/CursorKeep-1.
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
-فایل نصبی در `dist\CursorKeep-1.4.1.msi` ساخته می‌شود.
+خود برنامه در `dist\CursorKeep.exe` ساخته می‌شود.
