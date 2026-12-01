@@ -1,0 +1,91 @@
+/* cursorrtl-version:2 */
+/* --- Cursor RTL Fix --- */
+/* --- 1. General AI Responses (Right to Left) --- */
+.anysphere-markdown-container-root,
+.markdown-section,
+.markdown-root,
+.ui-markdown,
+.composer-human-message-content,
+[data-message-kind] {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+.markdown-root p,
+.markdown-root li,
+.ui-markdown p,
+.ui-markdown li,
+.ui-markdown__paragraph,
+.ui-markdown__list,
+.ui-markdown__list-item {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+.markdown-root pre,
+.markdown-root code,
+.ui-markdown pre,
+.ui-markdown code,
+.ui-markdown__inline-code {
+    direction: ltr !important;
+    text-align: left !important;
+}
+
+/* --- 2. User Input & History (Lexical Editor) --- */
+.aislash-editor-input,
+.aislash-editor-input-readonly,
+.composer-human-message {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+/* --- 3. Input Placeholder Fix --- */
+.aislash-editor-placeholder {
+    direction: rtl !important;
+    text-align: right !important;
+    right: 15px !important;
+    left: auto !important;
+}
+
+/* --- 4. Fix List Bullets --- */
+.markdown-section ul,
+.markdown-section ol,
+.markdown-root ul,
+.markdown-root ol {
+    padding-right: 20px !important;
+    padding-left: 0 !important;
+}
+
+/* --- 5. TABLE FIXES (Independent Scrolling) --- */
+.markdown-table-container {
+    direction: ltr !important;
+    overflow-x: auto !important;
+    max-width: 100% !important;
+    display: block !important;
+    border-radius: 4px;
+}
+
+table.markdown-table {
+    direction: rtl !important;
+    width: max-content !important;
+    min-width: 100% !important;
+    border-collapse: collapse !important;
+}
+
+.markdown-table th,
+.markdown-table td {
+    text-align: right !important;
+    border: 1px solid var(--vscode-textSeparator-foreground) !important;
+    padding: 6px 10px !important;
+}
+
+/* --- 6. Code Blocks LTR (Strict Override) --- */
+code,
+pre,
+.markdown-code-outer-container,
+.cursor-code-block-content,
+.monaco-editor {
+    direction: ltr !important;
+    text-align: left !important;
+    unicode-bidi: plaintext !important;
+}

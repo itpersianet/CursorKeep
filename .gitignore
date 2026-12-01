@@ -1,0 +1,11 @@
+dist/
+tools/
+graphify-out/
+.cursor/
+*.cursorkeep
+/CursorKeep.exe
+src/*.obj
+src/*.res
+src/*.lib
+src/*.exp
+src/CursorKeep.dll

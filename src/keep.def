@@ -1,0 +1,4 @@
+LIBRARY CursorKeep
+EXPORTS
+    Start
+    SelfTest
